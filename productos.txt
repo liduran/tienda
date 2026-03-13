@@ -2,3 +2,5 @@ Arroz
 Leche 
 huevos
 pan
+Azucar
+Cafe
